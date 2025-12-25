@@ -13,7 +13,6 @@ public static class AttendanceSeed
     {
       new Attendance
           {
-            Id = 1,
             Participant = "Alice",
             Date = DateTime.Today,
             Status = "Hadir",
@@ -21,11 +20,17 @@ public static class AttendanceSeed
           },
       new Attendance
           {
-            Id = 2,
             Participant = "Bob",
             Date = DateTime.Today,
             Status = "Tidak Hadir",
             Notes = "Sakit"
+          },
+      new Attendance
+          {
+            Participant = "Charlie",
+            Date = DateTime.Today,
+            Status = "Hadir",
+            Notes = "Terlambat"
           }
     };
   }

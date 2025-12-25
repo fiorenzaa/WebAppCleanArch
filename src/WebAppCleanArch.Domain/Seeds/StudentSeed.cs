@@ -11,9 +11,9 @@ public static class StudentSeed
 
     return new List<Student>
     {
-    new Student { Id = 1, Name = "Alice", Email = "alice@example.com", Age = 20 },
-    new Student { Id = 2, Name = "Bob", Email = "bob@example.com", Age = 22 },
-    new Student { Id = 3, Name = "Charlie", Email = "charlie@example.com", Age = 21 }
+    new Student { Name = "Alice", Email = "alice@example.com", Age = 20 },
+    new Student { Name = "Bob", Email = "bob@example.com", Age = 22 },
+    new Student { Name = "Charlie", Email = "charlie@example.com", Age = 21 }
     };
   }
 }

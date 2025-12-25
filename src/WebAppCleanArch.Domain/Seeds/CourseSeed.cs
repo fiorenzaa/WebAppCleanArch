@@ -13,7 +13,6 @@ public static class CourseSeed
     {
       new Course
         {
-          Id = 1,
           CourseName = "Algoritma Pemrograman",
           Lecturer = "Bunyamin, S.Kom, M.Kom.",
           Day = "Monday",
@@ -23,13 +22,21 @@ public static class CourseSeed
         },
       new Course
         {
-          Id = 2,
           CourseName = "Sistem Basis Data",
           Lecturer = "Veronikha, S.Kom, M.Kom.",
           Day = "Wednesday",
           Start = "08:00",
           End = "10:00",
           Place = "Gedung A Ruangan 0210"
+        },
+      new Course
+        {
+          CourseName = "Sistem Digital",
+          Lecturer = "Setyorini, S.Kom, M.Kom",
+          Day = "Saturday",
+          Start = "08:00",
+          End = "10:00",
+          Place = "TULT 0810"
         }
     };
   }

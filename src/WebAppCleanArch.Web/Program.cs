@@ -47,10 +47,13 @@ using (var scope = app.Services.CreateScope())
         var context = services.GetRequiredService<ApplicationDbContext>();
         context.Database.Migrate();
 
+        Console.WriteLine("Starting seed..."); 
         ApplicationDbInitializer.Initialize(context);
+        Console.WriteLine("Seed completed!");
     }
     catch (Exception ex)
     {
+        Console.WriteLine($"ERROR: {ex.Message}");
         var logger = services.GetRequiredService<ILogger<Program>>();
         logger.LogError(ex, "An error occurred creating the DB.");
     }
